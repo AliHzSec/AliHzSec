@@ -1,24 +1,7 @@
-<h2 align="center">Hi, I'm Ali</h2>
+Hey! I'm Ali Hamidizadeh, known online as AliHzSec. I'm a software developer and security researcher who loves taking things apart, figuring out how they work, and exploring what's happening under the hood.
 
-<p align="center">
-  Security Researcher & Software Developer
-</p>
+I'm mostly into web and mobile security, vulnerability research, and penetration testing. I also enjoy building tools, automating security tasks, and messing around with Linux, networking, and reverse engineering.
 
-<br>
+I believe one of the best ways to understand something is to get your hands dirty and explore it yourself.
 
-<div align="center">
-
-  [![Email](https://img.shields.io/badge/Email-AliHzSec%40gmail.com-red?style=flat&logo=gmail)](mailto:AliHzSec@gmail.com)
-  [![Twitter](https://img.shields.io/badge/Twitter-@AliHzSec-1DA1F2?style=flat&logo=twitter)](https://x.com/AliHzSec)
-  [![Discord](https://img.shields.io/badge/Discord-AliHzSec-7289DA?style=flat&logo=discord)](https://discordapp.com/users/AliHzSec)
-  [![Telegram](https://img.shields.io/badge/Telegram-AliHzSec-0088cc?style=flat&logo=telegram)](https://t.me/AliHzSec)
-
-</div>
-
-<br>
-
-<p align="center">
-  <a href="#">
-    <img height="170em" src="./profile/stats.svg" alt="Stats" />
-  </a>
-</p>
+Email: [AliHzSec@gmail.com](mailto:AliHzSec@gmail.com)  ·  X: [@AliHzSec](https://x.com/AliHzSec)
